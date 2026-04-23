@@ -1,17 +1,35 @@
-# voice_calling_agent
+# Voice Calling Agent & Abandoned Cart Recovery System
 
-A new Flutter project.
+An intelligent voice calling solution integrated with abandoned cart recovery functionality for e-commerce platforms.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+### Voice Calling Agent
+- AI-powered voice conversations
+- Real-time speech recognition and synthesis
+- Multi-language support
+- Call recording and analytics
+- Integration with popular CRM systems
 
-A few resources to get you started if this is your first Flutter project:
+### Abandoned Cart Recovery
+- Automated cart tracking
+- Smart reminder scheduling
+- Voice call notifications
+- SMS and email fallback options
+- Recovery rate analytics
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 📋 Prerequisites
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter SDK (>=3.0.0)
+- Dart (>=3.0.0)
+- Android Studio / VS Code
+- iOS (Xcode for Mac) or Android SDK
+- Node.js (for backend services)
+
+## 🔧 Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/VeeraBhadramR/voice_calling_Agent_and_abandoned_cart.git
+cd voice_calling_Agent_and_abandoned_cart
